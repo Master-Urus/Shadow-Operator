@@ -10,10 +10,11 @@ export default function HomePage() {
       <header className="border-b border-zinc-800">
         <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center shadow-lg shadow-purple-500/20">
               <Ghost className="w-6 h-6 text-white" />
             </div>
-            <span className="text-xl font-bold text-white">Shadow Operator</span>
+            <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white to-zinc-400">Shadow Operator</span>
+            <span className="px-2 py-0.5 rounded text-xs font-bold bg-gradient-to-r from-purple-500 to-pink-500 text-white ml-2">V2</span>
           </div>
         </div>
       </header>
@@ -24,9 +25,9 @@ export default function HomePage() {
           <Sparkles className="w-4 h-4 text-purple-400" />
           <span className="text-sm text-zinc-400">AI-Powered Creator Intelligence</span>
         </div>
-        <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
+        <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight">
           One URL In.<br />
-          <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent drop-shadow-sm">
             Full Shadow Package
           </span> Out.
         </h1>
@@ -40,7 +41,7 @@ export default function HomePage() {
       <section className="max-w-6xl mx-auto px-6 pb-20">
         <div className="grid md:grid-cols-2 gap-8">
           {/* Synthesize AI */}
-          <div className="card group hover:border-purple-500/50 transition-colors">
+          <div className="card group hover:scale-[1.02] hover:border-indigo-500/50 hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-300">
             <div className="w-14 h-14 rounded-xl bg-purple-500/20 flex items-center justify-center mb-6">
               <Brain className="w-7 h-7 text-purple-400" />
             </div>
@@ -72,7 +73,7 @@ export default function HomePage() {
           </div>
 
           {/* Ghostriter OS */}
-          <div className="card group hover:border-pink-500/50 transition-colors">
+          <div className="card group hover:scale-[1.02] hover:border-pink-500/50 hover:shadow-2xl hover:shadow-pink-500/10 transition-all duration-300">
             <div className="w-14 h-14 rounded-xl bg-pink-500/20 flex items-center justify-center mb-6">
               <Ghost className="w-7 h-7 text-pink-400" />
             </div>
@@ -106,9 +107,10 @@ export default function HomePage() {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-zinc-800">
-        <div className="max-w-6xl mx-auto px-6 py-8 text-center text-zinc-500 text-sm">
-          Shadow Operator v1.0 — Powered by Ollama + Qwen3
+      <footer className="border-t border-zinc-800/50 backdrop-blur-sm relative z-10">
+        <div className="max-w-6xl mx-auto px-6 py-8 flex justify-between items-center text-zinc-500 text-sm">
+          <span>Shadow Operator v2.0.0</span>
+          <span>Powered by Advanced Local AI</span>
         </div>
       </footer>
     </main>
